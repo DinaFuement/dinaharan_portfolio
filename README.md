@@ -1,70 +1,60 @@
-# Dinaharan Fuement P · Portfolio (Flutter)
+# Dinaharan Fuement P · Portfolio
 
-Responsive portfolio for web and mobile, with a detail page for every project.
+Personal portfolio built with Flutter for web and mobile. Every project has its own detail page, and the contact form saves each message to Firebase and notifies me by email and push.
+
+## Features
+- Responsive layout for phone, tablet and desktop, with light and dark themes
+- Home page: intro, selected work, about, experience and education, contact
+- A detail page for every project: overview, role, key features, tech stack and a scrollable screenshot gallery that opens full screen
+- Contact form that stores each message in Firestore, emails me, sends the visitor an auto-reply and pushes a notification to my devices
+- Free to run: Firebase Spark plan, Gmail and Vercel Hobby
+
+## Tech
+Flutter (Material 3), go_router, google_fonts, url_launcher, http, Firebase (Firestore and Cloud Messaging), a Vercel serverless function (Node.js) and Nodemailer.
+
+## Project structure
+```
+lib/
+  core/
+    constants/   app_strings, app_icons, app_images, app_links, app_colors
+    data/        projects list, contact repository
+    models/      Project model
+    theme/ utils/ widgets/
+  features/home/ and project pages
+api/contact.js   serverless function for the contact form
+owner_app/       small Flutter app that receives push notifications
+scripts/         local API server and Firebase check
+```
+All text, icons, images, links and colours live in the `constants` files, not inside the widgets.
+
+## Run the app
 Needs Flutter 3.27 or newer.
-
-## Pages
-- `/` Home: intro, selected work, about, experience & education, contact
-- `/projects/<slug>` One page per project: summary, role/when/platform, a scrollable screenshot gallery (tap to open full screen), overview, what I did, key features, tech, next project
-
-## Where things live (edit these, not the widgets)
-```
-lib/core/constants/
-  app_strings.dart   ← ALL text, including every project's content
-  app_icons.dart     ← all icons
-  app_images.dart    ← all image paths (screenshots, profile photo)
-  app_links.dart     ← email, phone, LinkedIn, GitHub, store links, resume
-  app_colors.dart    ← colours (light + dark)
-lib/core/data/projects.dart   ← project list, built only from the constants above
-lib/core/models/project.dart  ← Project model
-```
-
-## Replacing the demo screenshots
-The images in `assets/images/projects/<project>/1.png … 4.png` are labelled demo placeholders.
-1. Take 3–4 screenshots per project.
-2. Save them with the **same file names** (overwrite 1.png, 2.png …). Any size works: they are shown with `BoxFit.contain` inside a fixed-ratio box, so tall reel-style phone shots and wide web shots never get cropped.
-   - Phone apps use a 9:16 frame (1080×1920 is ideal).
-   - Web/agent projects (Inflow Care, Gold Alert) use a 16:10 frame (1600×1000 is ideal).
-3. In `projects.dart`, add `demoImages: false` to that project so the "Demo images" note disappears.
-4. To change the captions under each screenshot, edit the `...Shots` lists in `app_strings.dart`.
-
-To add a 4th image to a 3-image project, drop in `4.png`, then add the path in `app_images.dart` and a caption in `app_strings.dart`.
-
-To regenerate the placeholders: `python3 scripts/make_demo_images.py assets/images/projects`
-
-## Other things to fill in
-- `web/resume.pdf`: your resume (served at `/resume.pdf`)
-- `AppLinks.hallmarkAppStore`: App Store link (the button appears automatically)
-- `AppImages.profile`: set to `'assets/images/profile.jpg'` after adding your photo
-- The Inflow Care, StorageMaster, Medrxez, Mercu HR and Study Hub text in `app_strings.dart` (marked `TODO(HI)`)
-
-## Run
 ```bash
 flutter pub get
-flutter run -d chrome     # web
-flutter run               # phone
-flutter test
+flutter run -d chrome      # web
+flutter run                # phone or emulator
 ```
+Without a backend, the contact form falls back to opening the visitor's mail app.
 
-## Publish to Vercel (when you're ready)
-A Vercel project named `dinaharan-portfolio` already exists on your account, empty, with nothing deployed.
-
-**Option A, GitHub (auto-deploys on push):** push this folder to a GitHub repo, then in Vercel open the `dinaharan-portfolio` project → Settings → Git → connect the repo. `vercel.json` installs Flutter and runs `flutter build web --release` for you.
-
-**Option B, from your PC:**
+## Run the contact form locally
+1. Follow `FIREBASE_SETUP.md` to create the Firebase project and fill in `.env` from `.env.example`.
+2. Start the local API and the app:
 ```bash
-flutter build web --release
-cd build/web
-npx vercel --prod
-```
-
-After the first deploy: Vercel → Project → Settings → Deployment Protection → turn **Vercel Authentication off**, otherwise visitors to the `.vercel.app` link get asked to log in.
-
-
-
-To run the notification ----------------------------------------------------
-
 npm install
 node --env-file=.env scripts/dev-api.js
-
 flutter run -d chrome --dart-define=API_BASE=http://localhost:3000
+```
+3. Optional check of the Firebase setup: `node --env-file=.env scripts/check-firebase.js`
+
+Never commit `.env` or a service account key.
+
+## Push notifications
+`owner_app/` is a small Flutter app that runs on my phone or browser and shows each new contact message as a notification. Setup steps are in `owner_app/SETUP.md`.
+
+## Deploy
+The site is hosted on Vercel. `vercel.json` installs Flutter and builds the web app with `flutter build web --release`. The serverless function in `api/` runs on the same project. Set the environment variables listed in `.env.example` in the Vercel project settings.
+
+## Contact
+- Email: fuementdina@gmail.com
+- LinkedIn: [linkedin.com/in/dinaharan-fuement](https://www.linkedin.com/in/dinaharan-fuement)
+- GitHub: [github.com/DinaFuement](https://github.com/DinaFuement)
