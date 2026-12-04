@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#1A1A1A"/>
+  <g transform="translate(-10 0)">
+    <!-- D -->
+    <path fill-rule="evenodd" fill="#FAF8F4" d="M96 144 H184 A112 112 0 0 1 184 368 H96 Z M148 196 V316 H184 A60 60 0 0 0 184 196 Z"/>
+    <!-- F: stem + two arms with angled cut ends -->
+    <path fill="#5EC4D6" d="M320 144 H440 L408 196 H372 V236 H412 L384 284 H372 V368 H320 Z"/>
+  </g>
+</svg>

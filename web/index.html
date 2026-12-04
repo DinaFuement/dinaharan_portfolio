@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Dinaharan Fuement P — Flutter Developer | Mobile &amp; React Web</title>
+  <meta name="description" content="Flutter developer in Chennai with 3+ years building cross-platform mobile apps (Clean Architecture, BLoC, Firebase) and React web apps. Hallmark Caregiver App live on Google Play and the App Store.">
+  <meta name="theme-color" content="#06B6D4">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dinaharan Fuement P">
+  <meta property="og:description" content="Cross-platform mobile apps with Flutter and responsive web apps with React.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Dinaharan F.">
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #FAF8F4; }
+    @media (prefers-color-scheme: dark) { html, body { background: #FAF8F4; } }
+    #splash {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 18px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: #475569; transition: opacity .35s ease;
+    }
+    #splash .logo { width: 56px; height: 56px; animation: pulse 1.4s ease-in-out infinite; }
+    #splash .old-logo {
+      width: 56px; height: 56px; border-radius: 12px;
+      background: #1A1A1A;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; font-size: 22px;
+      
+      animation: pulse 1.4s ease-in-out infinite;
+    }
+    #splash small { letter-spacing: .12em; font-size: 11px; text-transform: uppercase; }
+    @keyframes pulse { 50% { transform: scale(.92); opacity: .75; } }
+  </style>
+</head>
+<body>
+  <div id="splash"><img class="logo" src="favicon.svg" alt="DF"><small>Loading portfolio…</small></div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('splash');
+      if (s) { s.style.opacity = '0'; setTimeout(function () { s.remove(); }, 400); }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

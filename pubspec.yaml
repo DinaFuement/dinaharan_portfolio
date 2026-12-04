@@ -1,0 +1,47 @@
+name: dinaharan_portfolio
+description: Personal portfolio of Dinaharan Fuement P, Flutter Developer.
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  go_router: ^14.6.2
+  google_fonts: ^6.2.1
+  url_launcher: ^6.3.1
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+# App icon for Android / iOS / web. Run:  dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#1A1A1A"
+  adaptive_icon_foreground: assets/icon/app_icon_foreground.png
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  # Flutter needs every image folder listed separately.
+  assets:
+    - assets/images/
+    - assets/images/projects/hallmark/
+    - assets/images/projects/gold_agent/
+    - assets/images/projects/shop_ledger/
+    - assets/images/projects/inflow_care/
+    - assets/images/projects/storage_master/
+    - assets/images/projects/medrxez/
+    - assets/images/projects/mercu_hr/
+    - assets/images/projects/study_hub/

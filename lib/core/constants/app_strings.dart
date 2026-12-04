@@ -1,0 +1,329 @@
+/// Every piece of text on the site lives here.
+/// Edit wording in this file only. Widgets never hardcode strings.
+abstract final class AppStrings {
+  // ── App / SEO ────────────────────────────────────────────────────────────
+  static const appTitle = 'Dinaharan Fuement P';
+
+  // ── Profile ──────────────────────────────────────────────────────────────
+  static const name = 'Dinaharan Fuement P';
+  static const firstName = 'Dinaharan';
+  static const initials = 'DF';
+  static const role = 'Flutter Developer';
+  static const location = 'Chennai, India';
+  static const timezone = 'IST (UTC+5:30)';
+
+  // ── Nav ──────────────────────────────────────────────────────────────────
+  static const navWork = 'Work';
+  static const navAbout = 'About';
+  static const navExperience = 'Experience';
+  static const navContact = 'Contact';
+  static const navResume = 'Resume';
+  static const navMenu = 'Menu';
+  static const close = 'Close';
+  static const back = 'Back';
+  static const shortName = 'Dinaharan F.';
+  static const drawerContact = 'Get in touch';
+  static const scrollLeft = 'Previous';
+  static const scrollRight = 'Next';
+  static const lightMode = 'Light mode';
+  static const darkMode = 'Dark mode';
+
+  // ── Hero ─────────────────────────────────────────────────────────────────
+  static const heroHello = "Hi, I'm Dinaharan.";
+  static const heroLine = 'I build Flutter apps that people use every day.';
+  static const heroIntro =
+      "I'm a Flutter developer in Chennai with a little over three years of experience. "
+      'Most of my work is mobile apps written with Clean Architecture and BLoC, plus some React on the web. '
+      'Right now I work on the Hallmark Caregiver app at Dynamic Biz Software Solution. '
+      'It is live on Google Play and the App Store.';
+  static const heroNowLabel = 'Currently';
+  static const heroNow =
+      'Working on actionable shift-reminder notifications for Hallmark, on Android and iOS.';
+  static const heroCtaWork = 'See my work';
+  static const heroCtaContact = 'Get in touch';
+
+  // ── Section titles ───────────────────────────────────────────────────────
+  static const workTitle = 'Selected work';
+  static const workSubtitle =
+      'Apps I have built at work and on my own. Click any project to see screenshots and what I did on it.';
+  static const aboutTitle = 'About';
+  static const experienceTitle = 'Experience';
+  static const educationTitle = 'Education';
+  static const contactTitle = 'Say hello';
+
+  // ── Work cards ───────────────────────────────────────────────────────────
+  static const featured = 'Featured';
+  static const live = 'Live';
+  static const viewProject = 'View project';
+  static const screenshotsCount = 'screenshots';
+
+  // ── About ────────────────────────────────────────────────────────────────
+  static const aboutP1 =
+      'I started out with front-end work (HTML, CSS, jQuery, React) and moved to Flutter because I liked '
+      'shipping one codebase to both Android and iOS. Since 2022 I have built mobile apps for healthcare, '
+      'HR, storage and education, and a few React web apps along the way.';
+  static const aboutP2 =
+      'Day to day I work across the whole feature: API data source, repository, BLoC and UI. '
+      'I write unit and widget tests for every new feature, watch Crashlytics for problems, '
+      'and when the backend misbehaves I write up a clear bug report and ship a safe workaround on mobile.';
+  static const aboutP3 =
+      'I use AI tools like Claude, GPT, Gemini and Copilot as part of my workflow, mostly to explore '
+      'options and speed up the boring parts. The decisions and the debugging stay with me.';
+  static const aboutStackTitle = 'What I work with';
+
+  static const stackMobileTitle = 'Mobile';
+  static const stackMobile = [
+    'Flutter & Dart',
+    'BLoC',
+    'Clean Architecture',
+    'go_router',
+    'REST APIs',
+  ];
+  static const stackFirebaseTitle = 'Firebase & release';
+  static const stackFirebase = [
+    'Firebase',
+    'FCM & local notifications',
+    'Crashlytics',
+    'Play Store & App Store releases',
+  ];
+  static const stackWebTitle = 'Web';
+  static const stackWeb = [
+    'React JS',
+    'JavaScript & TypeScript',
+    'HTML & CSS',
+  ];
+  static const stackToolsTitle = 'Tools & process';
+  static const stackTools = [
+    'Unit & widget testing',
+    'Azure DevOps',
+    'Git & GitHub',
+    'Agile',
+    'Azure WAF / CSP basics',
+  ];
+
+  // ── Experience ───────────────────────────────────────────────────────────
+  static const job1Period = 'Aug 2024 – Present';
+  static const job1Role = 'Flutter Developer';
+  static const job1Company = 'Dynamic Biz Software Solution, Chennai';
+  static const job1Points = [
+    'Develop the Hallmark Caregiver app (Flutter, Clean Architecture, BLoC, Firebase, REST APIs) and release the Android and iOS builds.',
+    'Replaced hardcoded terms and conditions with API-driven HTML, and added W2/1099 logic that does not break existing profiles.',
+    'Built actionable push notifications with FCM and flutter_local_notifications.',
+    'Write unit and widget tests for each feature; use Crashlytics for weekly stability reports.',
+  ];
+
+  static const job2Period = 'Jul 2022 – Jul 2024';
+  static const job2Role = 'Flutter & Front-end Developer';
+  static const job2Company = 'Gowebez, Chennai';
+  static const job2Points = [
+    'Built Flutter apps including StorageMaster, Medrxez, Mercu HR and Study Hub.',
+    'Built React JS web apps such as Inflow Care.',
+  ];
+
+  // ── Education ────────────────────────────────────────────────────────────
+  static const edu1Title = 'B.E. Electronics & Communication Engineering';
+  static const edu1Period = '2018 – 2022';
+  static const edu1Meta = 'Paavai Engineering College, Namakkal';
+  static const edu2Title = 'Front End Development (HTML, CSS, jQuery, React JS)';
+  static const edu2Meta = 'Great Learning Academy · Certificate';
+  static const edu3Title = 'Flutter UI Bootcamp';
+  static const edu3Meta = 'Great Learning Academy · Certificate';
+
+  // ── Contact ──────────────────────────────────────────────────────────────
+  static const contactIntro =
+      "If you're hiring for a Flutter or React role, or have an app you want built, I'd like to hear about it. "
+      'Email is the quickest way to reach me.';
+  static const contactEmail = 'Email';
+  static const contactPhone = 'Phone';
+  static const contactWhatsapp = 'WhatsApp';
+  static const contactLinkedin = 'LinkedIn';
+  static const contactGithub = 'GitHub';
+  static const contactLocation = 'Based in';
+  static const linkedinHandle = 'in/dinaharan-fuement';
+  static const githubHandle = 'DinaFuement';
+  static const copied = 'Copied to clipboard';
+  static const copy = 'Copy';
+  static const couldNotOpen = 'Could not open the link';
+  static const resumeOnWebsite = 'The resume will be available once the website is live.';
+
+  // Form
+  static const formTitle = 'Or send a quick message';
+  static const formName = 'Your name';
+  static const formEmail = 'Your email';
+  static const formMessage = 'Message';
+  static const formNameHint = 'Dina';
+  static const formEmailHint = 'dina@company.com';
+  static const formMessageHint = 'Tell me about the role or project';
+  static const formSend = 'Send';
+  static const formNameError = 'Please add your name';
+  static const formEmailError = 'That email doesn\'t look right';
+  static const formMessageError = 'A few more words, please (10+ characters)';
+  static const formSubjectPrefix = 'Portfolio message from';
+  static const formSending = 'Sending…';
+  static const formThanks = 'Thanks! Your message is in. A confirmation is on its way to your inbox.';
+  static const formFallback = 'Couldn\'t reach the server, so your mail app was opened instead. Just press send.';
+  static const formOpened = 'Your mail app should be open with the message ready. Just press send.';
+
+  // ── Footer ───────────────────────────────────────────────────────────────
+  static const footerBuilt = 'Designed and built by me, in Flutter.';
+  static const backToTop = 'Back to top';
+
+  // ── Project page ─────────────────────────────────────────────────────────
+  static const allProjects = 'All projects';
+  static const metaRole = 'Role';
+  static const metaWhen = 'When';
+  static const metaPlatform = 'Platform';
+  static const metaType = 'Type';
+  static const overview = 'Overview';
+  static const whatIDid = 'What I did';
+  static const keyFeatures = 'Key features';
+  static const builtWith = 'Built with';
+  static const screenshots = 'Screenshots';
+  static const tapToEnlarge = 'Tap a screenshot to view it larger.';
+  static const demoNotice = 'Demo images. Real screenshots coming soon.';
+  static const nextProject = 'Next project';
+  static const openPlayStore = 'Google Play';
+  static const openAppStore = 'App Store';
+  static const openRepo = 'Source code';
+  static const notFoundTitle = 'Project not found';
+  static const notFoundBody = "That page doesn't exist. Here's the way back.";
+  static const goHome = 'Back to home';
+
+  // ═════════════════════════════════════════════════════════════════════════
+  // PROJECT CONTENT
+  // ═════════════════════════════════════════════════════════════════════════
+
+  // Hallmark Caregiver
+  static const hallmarkTitle = 'Hallmark Caregiver App';
+  static const hallmarkType = 'Caregiver management';
+  static const hallmarkSummary =
+      'A caregiver management app for registration, shifts and daily work. It is live on Google Play and the App Store with 1.5k+ active users.';
+  static const hallmarkRole = 'Flutter Developer';
+  static const hallmarkWhen = '2024 – Present';
+  static const hallmarkPlatform = 'Android & iOS';
+  static const hallmarkOverview =
+      'Hallmark is what I work on every day at Dynamic Biz. Caregivers use it to register, accept the terms that match '
+      'their tax classification, request open shifts and confirm upcoming visits. The app follows Clean Architecture with '
+      'BLoC. A feature goes data source → repository → BLoC → UI, which keeps it testable and makes the next feature easier.';
+  static const hallmarkDid = [
+    'Built and maintain features end to end, from the API layer to the UI.',
+    'Released the Android and iOS builds to Google Play and the App Store.',
+    'Tracked down multi-layer bugs, like a validator, BLoC and summary widget all disagreeing about required fields.',
+    'Wrote bug reports for the API team when the backend failed, and shipped safe mobile-side workarounds.',
+  ];
+  static const hallmarkF1Title = 'Terms & conditions from the API';
+  static const hallmarkF1Body =
+      'Replaced hardcoded RichText terms with HTML fetched from a metadata endpoint, matched to the right template for each caregiver and rendered with flutter_html.';
+  static const hallmarkF2Title = 'W2 and 1099 registration';
+  static const hallmarkF2Body =
+      'W2-only fields are required only for W2 caregivers. Validation stays backward compatible, so existing profiles are never blocked by new required fields.';
+  static const hallmarkF3Title = 'Actionable shift reminders';
+  static const hallmarkF3Body =
+      'Push notifications with a Confirm button on Android and iOS, built with FCM and flutter_local_notifications.';
+  static const hallmarkF4Title = 'Per-item loading on open shifts';
+  static const hallmarkF4Body =
+      'Fixed a bug where requesting one shift showed a spinner on every card. The state now tracks the requested shift id, and each card listens to only its own slice.';
+  static const hallmarkTech = [
+    'Flutter',
+    'Dart',
+    'BLoC',
+    'Clean Architecture',
+    'go_router',
+    'REST APIs',
+    'flutter_html',
+    'Firebase',
+    'FCM',
+    'Crashlytics',
+    'Azure DevOps',
+  ];
+  static const hallmarkShots = [
+    'Open shifts',
+    'Registration',
+    'Terms & conditions',
+    'Shift reminder',
+  ];
+
+  // Gold Price Alert Agent
+  static const goldTitle = 'Gold Price Alert Agent';
+  static const goldType = 'Automation / AI agent';
+  static const goldSummary =
+      'A small agent that runs every day on a GitHub schedule, checks the gold price and emails an alert and a daily report to a shop owner.';
+  static const goldRole = 'Solo project';
+  static const goldWhen = '2026';
+  static const goldPlatform = 'GitHub Actions';
+  static const goldOverview =
+      "I built this for a friend's shop. Instead of checking the gold price by hand every morning, the owner now gets an email. "
+      'It runs automatically on a schedule in GitHub, so there is no server to look after.';
+  static const goldDid = [
+    'Set up the scheduled daily run on GitHub.',
+    'Wrote the price tracking and alert logic.',
+    'Built the daily email report sent to the owner\'s inbox.',
+  ];
+  static const goldTech = ['AI agent', 'GitHub Actions', 'Scheduled jobs', 'Email'];
+  static const goldShots = ['Daily email report', 'Scheduled run', 'Price alert'];
+
+  // ShopLedger
+  static const shopTitle = 'ShopLedger';
+  static const shopType = 'Billing & project management';
+  static const shopSummary =
+      "A billing and project management app I built for a friend's local shop. It is in daily use, with billing records stored in Firebase.";
+  static const shopRole = 'Solo project';
+  static const shopWhen = '2026';
+  static const shopPlatform = 'Flutter app';
+  static const shopOverview =
+      'The shop was tracking bills and work on paper. I built a simple Flutter app to create bills, keep them in Firebase '
+      'and manage ongoing projects in one place. It is used at the shop every day.';
+  static const shopDid = [
+    'Designed and built the whole app on my own.',
+    'Stored billing details in Firebase so nothing lives only on one phone.',
+    'Kept the UI simple enough for non-technical staff.',
+  ];
+  static const shopTech = ['Flutter', 'Dart', 'Firebase'];
+  static const shopShots = ['New bill', 'Bills', 'Projects', 'Bill details'];
+
+  // Inflow Care (TODO(HI): add details)
+  static const inflowTitle = 'Inflow Care';
+  static const inflowType = 'Web application';
+  static const inflowSummary = 'A web application I built with React JS while at Gowebez.';
+  static const inflowWhen = '2022 – 2024';
+  static const inflowPlatform = 'Web';
+  static const inflowOverview =
+      'One of the React projects from my time at Gowebez. A fuller write-up and real screenshots are coming soon.';
+  static const inflowTech = ['React JS', 'JavaScript', 'HTML', 'CSS'];
+  static const inflowShots = ['Dashboard', 'List view', 'Details'];
+
+  // StorageMaster (TODO(HI): add details)
+  static const storageTitle = 'StorageMaster';
+  static const storageType = 'Mobile app';
+  static const storageSummary = 'A Flutter mobile app I built at Gowebez.';
+  static const storageOverview =
+      'One of the Flutter apps from my time at Gowebez. A fuller write-up and real screenshots are coming soon.';
+
+  // Medrxez (TODO(HI): add details)
+  static const medrxezTitle = 'Medrxez';
+  static const medrxezType = 'Mobile app';
+  static const medrxezSummary = 'A Flutter mobile app I built at Gowebez.';
+  static const medrxezOverview =
+      'One of the Flutter apps from my time at Gowebez. A fuller write-up and real screenshots are coming soon.';
+
+  // Mercu HR (TODO(HI): add details)
+  static const mercuTitle = 'Mercu HR';
+  static const mercuType = 'HR app';
+  static const mercuSummary = 'An HR mobile app I built with Flutter at Gowebez.';
+  static const mercuOverview =
+      'One of the Flutter apps from my time at Gowebez. A fuller write-up and real screenshots are coming soon.';
+
+  // Study Hub (TODO(HI): add details)
+  static const studyTitle = 'Study Hub';
+  static const studyType = 'Learning app';
+  static const studySummary = 'A learning app I built with Flutter at Gowebez.';
+  static const studyOverview =
+      'One of the Flutter apps from my time at Gowebez. A fuller write-up and real screenshots are coming soon.';
+
+  // Shared for the Gowebez Flutter apps
+  static const gowebezWhen = '2022 – 2024';
+  static const gowebezRole = 'Flutter Developer';
+  static const mobilePlatform = 'Android & iOS';
+  static const flutterTech = ['Flutter', 'Dart'];
+  static const genericShots = ['Screen 1', 'Screen 2', 'Screen 3'];
+}

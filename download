@@ -1,0 +1,27 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock.bak
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Vercel
+.vercel
+
+# Secrets / node
+.env
+.env.local
+node_modules/
+serviceAccount*.json
+*-firebase-adminsdk-*.json
