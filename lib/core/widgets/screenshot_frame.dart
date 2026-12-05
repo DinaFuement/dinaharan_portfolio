@@ -79,7 +79,8 @@ class _ScreenshotFrameState extends State<ScreenshotFrame> {
     );
 
     return MouseRegion(
-      cursor: widget.onTap != null ? SystemMouseCursors.click : MouseCursor.defer,
+      cursor:
+          widget.onTap != null ? SystemMouseCursors.click : MouseCursor.defer,
       onEnter: (_) => setState(() => _hover = true),
       onExit: (_) => setState(() => _hover = false),
       child: GestureDetector(
@@ -92,7 +93,12 @@ class _ScreenshotFrameState extends State<ScreenshotFrame> {
                 children: [
                   frame,
                   const SizedBox(height: 8),
-                  Text(widget.caption!, style: AppText.small(context, 13)),
+                  Text(
+                    widget.caption!,
+                    maxLines: 3,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppText.small(context, 13),
+                  ),
                 ],
               ),
       ),

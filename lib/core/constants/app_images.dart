@@ -20,10 +20,11 @@ abstract final class AppImages {
     '$_p/hallmark/4.png',
   ];
 
-  static const goldAgent = [
-    '$_p/gold_agent/1.png',
-    '$_p/gold_agent/2.png',
-    '$_p/gold_agent/3.png',
+   static const goldAgent = [
+    '$_p/gold_agent/morning1_report.jpeg',
+    '$_p/gold_agent/eve1.jpeg',
+    '$_p/gold_agent/night1.jpeg',
+    '$_p/gold_agent/eve3.jpeg',
   ];
 
   static const shopLedger = [
@@ -34,9 +35,9 @@ abstract final class AppImages {
   ];
 
   static const inflowCare = [
-    '$_p/inflow_care/1.png',
-    '$_p/inflow_care/2.png',
-    '$_p/inflow_care/3.png',
+    '$_p/inflow_care/inflowcare_calender.jpeg',
+    '$_p/inflow_care/inflowcare_lead.jpeg',
+    '$_p/inflow_care/inflowcare_report.jpeg',
   ];
 
   static const storageMaster = [

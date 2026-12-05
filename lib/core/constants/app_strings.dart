@@ -124,7 +124,8 @@ abstract final class AppStrings {
   static const edu1Title = 'B.E. Electronics & Communication Engineering';
   static const edu1Period = '2018 – 2022';
   static const edu1Meta = 'Paavai Engineering College, Namakkal';
-  static const edu2Title = 'Front End Development (HTML, CSS, jQuery, React JS)';
+  static const edu2Title =
+      'Front End Development (HTML, CSS, jQuery, React JS)';
   static const edu2Meta = 'Great Learning Academy · Certificate';
   static const edu3Title = 'Flutter UI Bootcamp';
   static const edu3Meta = 'Great Learning Academy · Certificate';
@@ -144,7 +145,8 @@ abstract final class AppStrings {
   static const copied = 'Copied to clipboard';
   static const copy = 'Copy';
   static const couldNotOpen = 'Could not open the link';
-  static const resumeOnWebsite = 'The resume will be available once the website is live.';
+  static const resumeOnWebsite =
+      'The resume will be available once the website is live.';
 
   // Form
   static const formTitle = 'Or send a quick message';
@@ -160,9 +162,12 @@ abstract final class AppStrings {
   static const formMessageError = 'A few more words, please (10+ characters)';
   static const formSubjectPrefix = 'Portfolio message from';
   static const formSending = 'Sending…';
-  static const formThanks = 'Thanks! Your message is in. A confirmation is on its way to your inbox.';
-  static const formFallback = 'Couldn\'t reach the server, so your mail app was opened instead. Just press send.';
-  static const formOpened = 'Your mail app should be open with the message ready. Just press send.';
+  static const formThanks =
+      'Thanks! Your message is in. A confirmation is on its way to your inbox.';
+  static const formFallback =
+      'Couldn\'t reach the server, so your mail app was opened instead. Just press send.';
+  static const formOpened =
+      'Your mail app should be open with the message ready. Just press send.';
 
   // ── Footer ───────────────────────────────────────────────────────────────
   static const footerBuilt = 'Designed and built by me, in Flutter.';
@@ -247,20 +252,60 @@ abstract final class AppStrings {
   static const goldTitle = 'Gold Price Alert Agent';
   static const goldType = 'Automation / AI agent';
   static const goldSummary =
-      'A small agent that runs every day on a GitHub schedule, checks the gold price and emails an alert and a daily report to a shop owner.';
+      'An agent that runs on a GitHub schedule and emails me a gold report three times a day, with the price, the view for the next day and a likely price range to plan buying or selling.';
   static const goldRole = 'Solo project';
   static const goldWhen = '2026';
   static const goldPlatform = 'GitHub Actions';
   static const goldOverview =
-      "I built this for a friend's shop. Instead of checking the gold price by hand every morning, the owner now gets an email. "
-      'It runs automatically on a schedule in GitHub, so there is no server to look after.';
+      'I built this so I do not have to check the gold price by hand. '
+      'Three times a day, at 10:30 AM, 10:00 PM and 11:45 PM, a report lands in my inbox. '
+      'It shows the India (MCX) and US (COMEX) price, whether the price looks set to go up, down or sideways, how many rupees it moved, and a likely range for the next day. '
+      'I use it to decide when to buy or sell. It runs on GitHub on a schedule, so there is no server to look after.';
   static const goldDid = [
-    'Set up the scheduled daily run on GitHub.',
-    'Wrote the price tracking and alert logic.',
-    'Built the daily email report sent to the owner\'s inbox.',
+    'Set up three scheduled runs on GitHub: 10:30 AM, 10:00 PM and 11:45 PM.',
+    'Wrote the price tracking and the up, down or sideways view.',
+    'Built the email report with rupee change, likely price range and shop total with making and GST.',
+    'Added a warning in the email when a run is sent late, and an estimate when the retail rate cannot be read.',
   ];
-  static const goldTech = ['AI agent', 'GitHub Actions', 'Scheduled jobs', 'Email'];
-  static const goldShots = ['Daily email report', 'Scheduled run', 'Price alert'];
+  static const goldTech = [
+    'AI agent',
+    'GitHub Actions',
+    'Scheduled jobs',
+    'Email'
+  ];
+
+  // Gold: schedule and features (shown in "Key features")
+
+  static const goldShots = [
+    'Morning: view for today',
+    'Evening: view for tomorrow',
+    'Final close: next trading day',
+    'Jeweller rate with making and GST',
+  ];
+  static const goldFeat1Title = 'Three reports a day';
+  static const goldFeat1Body =
+      'Emails go out at 10:30 AM, 10:00 PM and 11:45 PM. Each one says which email it is (1 of 3, 2 of 3, 3 of 3) and when the next one is due.';
+  static const goldFeat2Title = 'Clear view: up, down or sideways';
+  static const goldFeat2Body =
+      'A one-word view with plain advice for buying and selling. It is based on the last COMEX move, the last 5 sessions and the 5-day average.';
+  static const goldFeat3Title = 'Rupee change in plain numbers';
+  static const goldFeat3Body =
+      'How much the price moved, in rupees, for 1 gram and 8 gram in 24K and 22K, plus the typical daily swing from the last 10 sessions.';
+  static const goldFeat4Title = 'Likely price range';
+  static const goldFeat4Body =
+      'A range for tomorrow or the next trading day: the last price plus or minus a typical daily move of about 2.2%. It shows the size of a move, not a forecast.';
+  static const goldFeat5Title = 'India and US prices together';
+  static const goldFeat5Body =
+      'Latest MCX gold price from India and COMEX gold from the US, with previous close, change and day range.';
+  static const goldFeat6Title = 'Shop total with making and GST';
+  static const goldFeat6Body =
+      'The jeweller rate for 8 gram with 12% making and 3% GST. If the retail rate cannot be read, the email says so and uses an estimate from MCX.';
+  static const goldFeat7Title = 'Late-run warning';
+  static const goldFeat7Body =
+      'If GitHub runs a report late, the email shows the slot time and how late it was sent, so the owner is never misled.';
+  static const goldFeat8Title = 'Honest by design';
+  static const goldFeat8Body =
+      'Every email states it is a momentum-based indicator, not financial advice, and links to the CME, MCX and Goodreturns pages to check.';
 
   // ShopLedger
   static const shopTitle = 'ShopLedger';
@@ -282,15 +327,25 @@ abstract final class AppStrings {
   static const shopShots = ['New bill', 'Bills', 'Projects', 'Bill details'];
 
   // Inflow Care (TODO(HI): add details)
+
   static const inflowTitle = 'Inflow Care';
   static const inflowType = 'Web application';
-  static const inflowSummary = 'A web application I built with React JS while at Gowebez.';
+  static const inflowSummary =
+      'A care-management web app built with React JS while I was at Gowebez. It brings leads, referrals, tasks, appointments and reports into one place.';
   static const inflowWhen = '2022 – 2024';
   static const inflowPlatform = 'Web';
   static const inflowOverview =
-      'One of the React projects from my time at Gowebez. A fuller write-up and real screenshots are coming soon.';
+      'Inflow Care is a web application for care agencies to manage the people and work around their business. '
+      'A staff member sees a calendar of follow-ups, appointments, tasks and events in one view. '
+      'Leads and referrals are tracked in lists with counts for open, overdue and due-today follow-ups, and saved views such as lead status, follow-up date and kanban. '
+      'Reports can be built for leads, referrals, staff, accounts, contacts and campaigns, and sent by email on a schedule. '
+      'I built it with React JS during my time at Gowebez.';
   static const inflowTech = ['React JS', 'JavaScript', 'HTML', 'CSS'];
-  static const inflowShots = ['Dashboard', 'List view', 'Details'];
+  static const inflowShots = [
+    'Calendar: follow-ups, appointments and tasks',
+    'Leads: counts, saved views and filters',
+    'Reports: build and email reports',
+  ];
 
   // StorageMaster (TODO(HI): add details)
   static const storageTitle = 'StorageMaster';
@@ -309,7 +364,8 @@ abstract final class AppStrings {
   // Mercu HR (TODO(HI): add details)
   static const mercuTitle = 'Mercu HR';
   static const mercuType = 'HR app';
-  static const mercuSummary = 'An HR mobile app I built with Flutter at Gowebez.';
+  static const mercuSummary =
+      'An HR mobile app I built with Flutter at Gowebez.';
   static const mercuOverview =
       'One of the Flutter apps from my time at Gowebez. A fuller write-up and real screenshots are coming soon.';
 

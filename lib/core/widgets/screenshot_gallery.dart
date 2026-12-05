@@ -70,7 +70,7 @@ class _ScreenshotGalleryState extends State<ScreenshotGallery> {
     final showArrows = !Responsive.isMobile(context);
 
     return SizedBox(
-      height: h + 30,
+      height: h + 78,
       child: Stack(children: [
         ListView.separated(
           controller: _sc,

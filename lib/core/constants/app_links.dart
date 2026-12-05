@@ -23,8 +23,8 @@ abstract final class AppLinks {
   // Project links (null = button hidden)
   static const hallmarkPlayStore =
       'https://play.google.com/store/apps/details?id=com.hallmark.live';
-  static const String? hallmarkAppStore =
-      null; // TODO(HI): paste App Store link
+  static const String hallmarkAppStore =
+      'https://apps.apple.com/us/app/hallmarkxl/id6744560614';
   static const String goldAgentRepo = 'https://github.com/DinaFuement/Gold';
   static const String? shopLedgerRepo = null;
 }
