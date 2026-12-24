@@ -165,7 +165,7 @@ abstract final class AppStrings {
   static const formThanks =
       'Thanks! Your message is in. A confirmation is on its way to your inbox.';
   static const formFallback =
-      'Couldn\'t reach the server, so your mail app was opened instead. Just press send.';
+      'Couldn\'t reach the server, so your mail app was opened instead. Just press send..';
   static const formOpened =
       'Your mail app should be open with the message ready. Just press send.';
 
